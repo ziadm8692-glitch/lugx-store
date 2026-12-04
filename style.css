@@ -1,0 +1,257 @@
+body {
+  margin: 0;
+  font-family: "Agrave Pro", cursive;
+  font-optical-sizing: auto;
+  font-weight: 1000;
+  font-style: normal;
+}
+
+.header {
+  background-color: red;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 10px 50px;
+}
+
+.header img {
+  height: 50px;
+  display: block;
+}
+
+.nav-links {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+}
+
+.Logo {
+  width: 100px;
+}
+
+.header-links a {
+  color: white;
+  padding: 5px 15px;
+  text-decoration: none;
+  border-radius: 15px;
+}
+
+.header-links a:hover {
+  color: blue;
+}
+
+.header-links button {
+  color: white;
+  background: #EE626B;
+  border: none;
+  border-radius: 15px;
+  padding: 5px 15px;
+  cursor: pointer;
+}
+
+.header-links button:hover {
+  background: #f2858c;
+}
+
+.landing {
+  background-color: red;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 30px 50px;
+  color: #ffffff;
+  gap: 30px;
+  border-radius: 0 0 50px 50px;
+}
+
+.landing-left {
+  max-width: 550px;
+}
+
+.landing-right img {
+  max-width: 340px;
+  width: 100%;
+  height: auto;
+  display: block;
+  border-radius: 20px;
+}
+
+.landing-left h1 {
+  font-weight: 700;
+}
+
+.landing-left h2 {
+  font-weight: 600;
+}
+
+.Landing-page-search {
+  position: relative;
+  display: inline-flex;
+  align-items: center;
+}
+
+.Landing-page-search input {
+  border-radius: 50px;
+  border: none;
+  padding: 8px 110px 8px 16px;
+  height: 32px;
+  box-sizing: border-box;
+  outline: none;
+}
+
+.Landing-page-search button {
+  position: absolute;
+  right: 0;
+  height: 32px;
+  color: white;
+  background: #EE626B;
+  border: none;
+  border-radius: 15px;
+  padding: 5px 15px;
+  cursor: pointer;
+}
+
+.Trending-Container {
+  padding: 30px 50px;
+}
+
+.Trending-Container span {
+  color: cadetblue;
+  text-transform: uppercase;
+}
+
+.btn {
+  height: 32px;
+  color: white;
+  background: #EE626B;
+  border: none;
+  border-radius: 15px;
+  padding: 5px 15px;
+  cursor: pointer;
+}
+
+.Trending-Header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.Trending-Header h1 {
+  margin-top: 0;
+}
+
+.card {
+  width: 250px;
+  background-color: #EEEEEE;
+  border-radius: 20px;
+  overflow: hidden;
+}
+
+.card > img {
+  width: 100%;
+  height: 250px;
+  object-fit: cover;
+  display: block;
+}
+
+.card-info {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 5px 25px;
+}
+
+.card-info img {
+  width: 45px;
+  height: 45px;
+  object-fit: contain;
+}
+
+.card.THUMB {
+  border-radius: 20px 20px 0 0;
+}
+
+.Trending-Cards {
+  display: flex;
+  justify-content: flex-start;
+  align-items: flex-start;
+  gap: 20px;
+  flex-wrap: wrap;
+  margin-top: 20px;
+}
+
+@media (max-width: 768px) {
+  .header {
+    padding: 10px 20px;
+    flex-wrap: wrap;
+    gap: 10px;
+  }
+
+  .landing {
+    flex-direction: column;
+    padding: 25px 20px;
+    border-radius: 0 0 30px 30px;
+  }
+
+  .Trending-Container {
+    padding: 25px 20px;
+  }
+
+  .card {
+    width: 100%;
+    max-width: 340px;
+  }
+}
+
+@media (max-width: 768px) {
+  .header {
+    padding: 10px 15px;
+    flex-wrap: wrap;
+    gap: 10px;
+  }
+
+  .header-links {
+    flex-wrap: wrap;
+    gap: 8px;
+  }
+
+  .header-links a {
+    padding: 5px 8px;
+    font-size: 14px;
+    white-space: nowrap;
+  }
+
+  .header-links button {
+    padding: 5px 10px;
+    font-size: 14px;
+    white-space: nowrap;
+  }
+
+  .landing {
+    flex-direction: column;
+    padding: 25px 20px;
+    border-radius: 0 0 30px 30px;
+  }
+
+  .Trending-Container {
+    padding: 25px 20px;
+  }
+
+  .card {
+    width: 100%;
+    max-width: 340px;
+  }
+}
+
+@media (max-width: 480px) {
+  .header {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .header-links {
+    width: 100%;
+    justify-content: space-between;
+    gap: 6px;
+  }
+}
